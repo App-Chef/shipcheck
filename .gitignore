@@ -10,5 +10,5 @@ Thumbs.db
 /dist/
 
 # Local environment
-config.bat
 node_modules
+config.bat
